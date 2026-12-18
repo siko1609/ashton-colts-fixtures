@@ -236,7 +236,7 @@ DTSTART;TZID=Europe/London:20261220T103000
 DTEND;TZID=Europe/London:20261220T123000
 TZID:Europe/London
 SUMMARY:Downend Saints Youth U11 vs Ashton FC U11 Colts
-LOCATION:Badminton Road Playing Fields, BS16 6QW
+LOCATION:Bromley Heath Park, Queensholm Crescent, BS16 6LQ
 DESCRIPTION:U11 Group 4
 BEGIN:VALARM
 TRIGGER:-P1D
